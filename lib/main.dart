@@ -8,6 +8,10 @@ void main() {
     create: (context) => ProductProvider(),
     child: MaterialApp(
       title: 'E-Commerce',
+      theme: ThemeData(
+        colorSchemeSeed: Colors.orange,
+        useMaterial3: true,
+      ),
       home: HomeScreen(),
     ),
   ));

@@ -5,8 +5,13 @@ class HomeScreen extends StatelessWidget{
 
   @override
   Widget build(BuildContext context){
-    return const Scaffold(
-      body: Center(child: Text('Home Screen')),
+    return  Scaffold(
+     appBar: AppBar(
+  title: const Text('E-Commerce'),
+  backgroundColor: Colors.orange,
+  foregroundColor: Colors.white,
+),
+      body: const Center(child: Text('Home Screen')),
 
     );
   }
