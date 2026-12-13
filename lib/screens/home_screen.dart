@@ -1,4 +1,6 @@
 import 'package:flutter/material.dart';
+import 'package:provider/provider.dart';
+import '../providers/product_provider.dart';
 
 class HomeScreen extends StatelessWidget{
   const HomeScreen({super.key});
@@ -8,10 +10,14 @@ class HomeScreen extends StatelessWidget{
     return  Scaffold(
      appBar: AppBar(
   title: const Text('E-Commerce'),
-  backgroundColor: Colors.orange,
+  backgroundColor: Colors.blue,
   foregroundColor: Colors.white,
 ),
-      body: const Center(child: Text('Home Screen')),
+     body: Column(
+  children: [
+    Text('Search here'),
+  ],
+),
 
     );
   }
