@@ -5,14 +5,14 @@ import 'screens/home_screen.dart';
 
 void main() {
   runApp(ChangeNotifierProvider(
-    create: (context) => ProductProvider(),
+   create: (context) => ProductProvider()..loadData(),
     child: MaterialApp(
       title: 'E-Commerce',
       theme: ThemeData(
-        colorSchemeSeed: Colors.orange,
+        colorSchemeSeed: Colors.blue,
         useMaterial3: true,
       ),
-      home: HomeScreen(),
+      home:  HomeScreen(),
     ),
   ));
 }
