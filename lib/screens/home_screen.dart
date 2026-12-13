@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 import '../providers/product_provider.dart';
+import '../widgets/product_card.dart';
 
 class HomeScreen extends StatelessWidget{
   const HomeScreen({super.key});
@@ -39,10 +40,20 @@ else if (provider.error != null)
   Center(child: Text(provider.error!))
 else
   Expanded(
-    child: Center(
-      child: Text('We Have  ${provider.products.length} Products'),
+  child: GridView.builder(
+    padding: const EdgeInsets.all(8),
+    gridDelegate: const SliverGridDelegateWithFixedCrossAxisCount(
+      crossAxisCount: 2,
+      childAspectRatio: 0.7,
+      crossAxisSpacing: 8,
+      mainAxisSpacing: 8,
     ),
+    itemCount: provider.products.length,
+    itemBuilder: (context, index) {
+      return ProductCard(product: provider.products[index]);
+    },
   ),
+),
   ],
 ),
 
