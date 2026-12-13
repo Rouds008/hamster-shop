@@ -34,6 +34,25 @@ class HomeScreen extends StatelessWidget{
         context.read<ProductProvider>().setSearch(value),
   ),
 ),
+SizedBox(
+  height: 48,
+  child: ListView(
+    scrollDirection: Axis.horizontal,
+    padding: const EdgeInsets.symmetric(horizontal: 8),
+    children: [
+      for (final c in ['all', ...provider.categories])
+        Padding(
+          padding: const EdgeInsets.only(right: 8),
+          child: ChoiceChip(
+            label: Text(c),
+            selected: provider.selectedCategory == c,
+            onSelected: (_) =>
+                context.read<ProductProvider>().selectCategory(c),
+          ),
+        ),
+    ],
+  ),
+),
 if (provider.isLoading)
   const Center(child: CircularProgressIndicator())
 else if (provider.error != null)
