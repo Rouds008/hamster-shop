@@ -1,5 +1,7 @@
 import 'package:flutter/material.dart';
+import 'package:provider/provider.dart';
 import '../models/product.dart';
+import '../providers/cart_provider.dart';
 
 class ProductDetailsScreen extends StatelessWidget {
   final Product product;
@@ -45,7 +47,12 @@ class ProductDetailsScreen extends StatelessWidget {
             SizedBox(
               width: double.infinity,
               child: ElevatedButton(
-                onPressed: () {},
+               onPressed: () {
+  context.read<CartProvider>().add(product);
+  ScaffoldMessenger.of(context).showSnackBar(
+    const SnackBar(content: Text('Added to cart')),
+  );
+},
                 child: const Text('Add to Cart'),
               ),
             ),
