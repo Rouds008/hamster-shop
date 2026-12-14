@@ -2,6 +2,8 @@ import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 import '../providers/product_provider.dart';
 import '../widgets/product_card.dart';
+import 'cart_screen.dart';
+
 
 class HomeScreen extends StatelessWidget{
   const HomeScreen({super.key});
@@ -14,6 +16,17 @@ class HomeScreen extends StatelessWidget{
   title: const Text('E-Commerce'),
   backgroundColor: Colors.blue,
   foregroundColor: Colors.white,
+  actions: [
+  IconButton(
+    icon: const Icon(Icons.shopping_cart),
+    onPressed: () {
+      Navigator.push(
+        context,
+        MaterialPageRoute(builder: (_) => const CartScreen()),
+      );
+    },
+  ),
+],
 ),
      body: Column(
   children: [
