@@ -12,21 +12,21 @@ class HomeScreen extends StatelessWidget{
   Widget build(BuildContext context){
       final provider = context.watch<ProductProvider>();
     return  Scaffold(
-     appBar: AppBar(
+appBar: AppBar(
   title: const Text('E-Commerce'),
   backgroundColor: Colors.blue,
   foregroundColor: Colors.white,
   actions: [
-  IconButton(
-    icon: const Icon(Icons.shopping_cart),
-    onPressed: () {
-      Navigator.push(
-        context,
-        MaterialPageRoute(builder: (_) => const CartScreen()),
-      );
-    },
-  ),
-],
+    IconButton(
+      icon: const Icon(Icons.shopping_cart),
+      onPressed: () {
+        Navigator.push(
+          context,
+          MaterialPageRoute(builder: (_) => const CartScreen()),
+        );
+      },
+    ),
+  ],
 ),
      body: Column(
   children: [
