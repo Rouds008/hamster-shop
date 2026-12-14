@@ -3,6 +3,7 @@ import 'package:provider/provider.dart';
 import '../providers/product_provider.dart';
 import '../widgets/product_card.dart';
 import 'cart_screen.dart';
+import '../providers/auth_provider.dart';
 
 
 class HomeScreen extends StatelessWidget{
@@ -26,6 +27,10 @@ appBar: AppBar(
         );
       },
     ),
+    IconButton(
+  icon: const Icon(Icons.logout),
+  onPressed: () => context.read<AuthProvider>().logout(),
+),
   ],
 ),
      body: Column(
