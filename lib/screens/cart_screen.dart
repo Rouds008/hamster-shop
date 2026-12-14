@@ -72,6 +72,16 @@ class CartScreen extends StatelessWidget {
                     ],
                   ),
                 ),
+                Padding(
+  padding: const EdgeInsets.fromLTRB(16, 0, 16, 16),
+  child: SizedBox(
+    width: double.infinity,
+    child: ElevatedButton(
+      onPressed: () {},
+      child: const Text('Checkout'),
+    ),
+  ),
+),
               ],
             ),
     );
