@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 import '../providers/cart_provider.dart';
+import 'checkout_screen.dart';
 
 class CartScreen extends StatelessWidget {
   const CartScreen({super.key});
@@ -77,7 +78,12 @@ class CartScreen extends StatelessWidget {
   child: SizedBox(
     width: double.infinity,
     child: ElevatedButton(
-      onPressed: () {},
+      onPressed: () {
+  Navigator.push(
+    context,
+    MaterialPageRoute(builder: (_) => const CheckoutScreen()),
+  );
+},
       child: const Text('Checkout'),
     ),
   ),
