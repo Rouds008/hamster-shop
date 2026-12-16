@@ -52,7 +52,13 @@ lib/
 
 ## Screenshots
 
-[Add screenshots here]
+![Home](screenshots/home.png)
+![Home dark mode](screenshots/home-dark.png)
+![Details](screenshots/details.png)
+![Cart](screenshots/cart.png)
+![Cart with quantity 2](screenshots/cart-qty2.png)
+![Checkout](screenshots/checkout.png)
+![Confirmation](screenshots/confirmation.png)
 
 ## Known issues and future improvements
 
